@@ -1,0 +1,4 @@
+- Clean and responsive layout
+- Simple navigation between pages
+- Contact form with basic styling
+- Easy to customize and extend
